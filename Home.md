@@ -1,0 +1,31 @@
+## 项目详情   Repo wiki
+---
+本项目旨在收录优秀的Windows应用以免大量搜寻的繁琐。
+
+应用是否优秀并不完全取决于开发者规模、使用技术、资本甚至知识水平，更重要的是身为开发者的自觉与素养。因此，在结尾处也列出黑名单以供参考。
+
+本项目使用GitBook Editor编辑并提交到GitBook服务器，随后由GitBook与GitHub之间的自动化集成将更改同步到GitHub。
+
+This repo aims to collect excellent Windows apps to save time from finding them.
+
+Whether an app is amazing never means more collaborators, advanced tech., money or knowledge. What really matters is consciousness and quality from developers. There is, hence, a black list at the end for reference.
+
+This repo is edited and pushed to GitBook server with GitBook Editor. Later changes will be synced to GitHub through auto integration.
+
+---
+
+## 常见问题   FAQs
+---
+1.我可以引用项目本身的内容吗？   Can I quote any content?
+
+当然可以。只要记得声明[GitBook项目来源](https://www.gitbook.com/book/emlvirus/windows-apps-that-amaze-us)即可。Of course you can. Just remember to claim [GitBook source](https://www.gitbook.com/book/emlvirus/windows-apps-that-amaze-us).
+
+2.我可以建议添加新应用吗？如果我是本应用开发者呢？   Can I suggestion a new app? What if I am developer of the app?
+
+欢迎任何建议添加新应用以贡献列表。您可以[新建一个issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new)并注明应用名称及官网或者向我[发送pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master)直接修改。无论如何，贡献都是受欢迎的。
+
+Anyone is welcome to suggest a new app to contribute. You can [create a new issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new) with app name & official web or [send me pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master) to fix it directly. Contribution is always welcome anyway.
+
+3.为何未启用GitBook的电子书生成功能？   Why didn't you enable ebooks generation on GitBook?
+
+考虑到该项目更新工作量大，频率快，稳定的电子书版本发布并不现实。   Considering that how great update the work amount and how high update frequency can be, a stable ebook release is NOT practical at all.
