@@ -32,7 +32,11 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 
 无论如何，贡献都是受欢迎的。
 
-3.为何未启用GitBook的电子书生成功能？
+3.这里面的软件有可疑行为！！！
+
+如果你发现有可疑的行为，请参考问题2中方式给出建议并说明具体行为。
+
+4.为何未启用GitBook的电子书生成功能？
 
 考虑到该项目更新工作量大，频率快，稳定的电子书版本发布并不现实。
 
@@ -52,6 +56,10 @@ But it is strongly recommended to use GitHub account to:
 
 Contribution is always welcome anyway.
 
-3.Why didn't you enable ebooks generation on GitBook?
+3.Hey. PUA in your list!!!!
+
+Please refer Q2 to give your suggestion. I will investigate into it asap.
+
+4.Why didn't you enable ebooks generation on GitBook?
 
 Considering that how great update the work amount and how high update frequency can be, a stable ebook release is NOT practical at all.
