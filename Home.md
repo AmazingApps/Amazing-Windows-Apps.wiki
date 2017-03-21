@@ -29,12 +29,13 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 但是强烈建议您使用GitHub账户：
 * [新建一个issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new)并注明应用名称及官网
 * 向我[发送pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master)直接修改。
+* 如果您不知道该说什么，您也可以卖个萌
 
 无论如何，贡献都是受欢迎的。
 
 3.这里面的软件有可疑行为！！！
 
-如果你发现有可疑的行为，请参考问题2中方式给出建议并说明具体行为。
+如果你发现有可疑的行为，请参考问题2中方式给出建议并说明具体行为。我将尽快进行调查。
 
 4.为何未启用GitBook的电子书生成功能？
 
