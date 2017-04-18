@@ -22,7 +22,7 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 
 2.我可以建议添加新应用吗？如果我是本应用开发者呢？如何进行？
 
-欢迎任何建议添加新应用以贡献列表。
+欢迎任何人建议添加新应用以贡献列表。
 
 您可以[通过邮件](mailto:EMLVIRUS@outlook.com)向我反馈，注意说明应用名称与官网。
 
