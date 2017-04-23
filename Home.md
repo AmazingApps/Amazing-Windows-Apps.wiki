@@ -31,9 +31,12 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
     您可以[通过邮件](mailto:EMLVIRUS@outlook.com)向我反馈，注意说明应用名称与官网。
 
     但是强烈建议您使用GitHub账户：
+    
     * [新建一个issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new)并注明应用名称及官网
-    * 如果您不知道该说什么，您也可以卖个萌
-    * 向我[发送pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master)直接修改。
+                            
+                         如果您不知道该说什么，您也可以卖个萌
+    
+     * 向我[发送pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master)直接修改。
 
     无论如何，贡献都是受欢迎的。
 
