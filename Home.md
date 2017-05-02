@@ -34,6 +34,7 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
     
     * [新建一个issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new)并注明应用名称及官网
         * 如果您不知道该说什么，您也可以卖个萌
+        * 请为每个建议的应用新建一个issue
     * 向我[发送pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master)直接修改。
 
     无论如何，贡献都是受欢迎的。
@@ -58,6 +59,7 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 
     But it is strongly recommended to use GitHub account to:
     * [create a new issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new) with app name & official web
+        * pls create a new issue for every new app individually
     * [send me pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master) to fix it directly. 
 
     Contribution is always welcome anyway.
