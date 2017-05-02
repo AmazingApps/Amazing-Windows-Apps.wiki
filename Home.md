@@ -34,18 +34,28 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
     
     * [新建一个issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new)并注明应用名称及官网
         * 如果您不知道该说什么，您也可以卖个萌
-        * 请为每个建议的应用新建一个issue
     * 向我[发送pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master)直接修改。
 
-    无论如何，贡献都是受欢迎的。
+    无论如何，贡献都是受欢迎的。 
 
-3. 这里面的软件有可疑行为！！！
+3. 如何减少进入列表的时间？
+
+    由于任何应用在加入列表之前都必须经过固定程序的测试以及审阅，因此，以下建议可能会一定程度的减少列入列表的时间：
+    
+    * 为每个建议的应用新建一个issue
+    * 提供更多详细信息，如便携化、多语言支持情况、跨平台支持情况、是否开源等
+    * 可信的第三方对该应用的审阅或测试结果
+
+4. 这里面的软件有可疑行为！！！
 
     如果你发现有可疑的行为，请参考问题2中方式给出建议并说明具体行为。我将尽快进行调查。
 
-4. 为何未启用GitBook的电子书生成功能？
+5. 为何未启用GitBook的电子书生成功能？
 
     考虑到该项目更新工作量大，频率快，稳定的电子书版本发布并不现实。
+
+---
+
 
 1. Can I quote any content?
 
@@ -59,15 +69,22 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 
     But it is strongly recommended to use GitHub account to:
     * [create a new issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new) with app name & official web
-        * pls create a new issue for every new app individually
     * [send me pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master) to fix it directly. 
 
     Contribution is always welcome anyway.
 
-3. Hey. PUA in your list!!!!
+3. How can I make my suggestion listed faster?
+
+    Any app must be sent to manual review before listed. Here are some advice for reducing review time:
+
+    * create a new issue for every app individually
+    * provide as much info as you can: portable, open source, cross-platform plan, etc.
+    * review result from a reliable third party
+
+4. Hey. PUA in your list!!!!
 
     Please refer Q2 to give your suggestion. I will investigate into it asap.
 
-4. Why didn't you enable ebooks generation on GitBook?
+5. Why didn't you enable ebooks generation on GitBook?
 
     Considering that how great update the work amount and how high update frequency can be, a stable ebook release is NOT practical at all.
