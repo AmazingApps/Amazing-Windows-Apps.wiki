@@ -40,7 +40,7 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 
 3. 如何减少进入列表的时间？
 
-    由于任何应用在加入列表之前都必须经过固定程序的测试以及审阅，因此，以下建议可能会一定程度的减少列入列表的时间：
+    由于任何应用在加入列表之前都必须经过[固定程序](https://github.com/EMLVIRUS/Amazing-Windows-Apps/wiki/Workflow-%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)的测试以及审阅，因此，以下建议可能会一定程度的减少列入列表的时间：
     
     * 为每个建议的应用新建一个issue
     * 提供更多详细信息，如便携化、多语言支持情况、跨平台支持情况、是否开源等
@@ -75,7 +75,7 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 
 3. How can I make my suggestion listed faster?
 
-    Any app must be sent to manual review before listed. Here are some advice for reducing review time:
+    Any app must be sent to [manual review](https://github.com/EMLVIRUS/Amazing-Windows-Apps/wiki/Workflow-%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B) before listed. Here are some advice for reducing review time:
 
     * create a new issue for every app individually
     * provide as much info as you can: portable, open source, cross-platform plan, etc.
