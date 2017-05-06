@@ -54,6 +54,10 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 
     考虑到该项目更新工作量大，频率快，稳定的电子书版本发布并不现实。
 
+6. 本项目会扩展到其它平台吗？比如Linux Android？
+
+    不会
+
 ---
 
 
@@ -88,3 +92,7 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
 5. Why didn't you enable ebooks generation on GitBook?
 
     Considering that how great update the work amount and how high update frequency can be, a stable ebook release is NOT practical at all.
+
+6. Will you work as similar repository for other platform like Linux, Android, etc.?
+
+    Never.
