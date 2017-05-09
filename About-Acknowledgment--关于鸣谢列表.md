@@ -1,0 +1,11 @@
+本项目从开始至今，受到许多帮助，对此再次[表示感谢](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
+* 如果您在鸣谢列表内的信息有任何变动，请[新建一个issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new)。除非有特殊情况，信息变更将在48小时内更新
+* 本项目欢迎任何形式的第三方宣传，当然前提是不盈利。本项目也将始终贯彻公益的初衷。
+    * 如过您是第三方宣传方，欢迎联系我将相关信息加入鸣谢列表
+
+---
+
+Since the start of this repository, many help is, again, [really grateful](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
+* If your info in the acknowledgmen is out-dated, pls [create an issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new). It will be updated in 48 hrs unless something really unexpected happened
+* Any third-party advertisement is welcome here with the premise of non-profit purpose. This repository will be always public welfare.
+    * If you did do that, welcome to contact me to add your info into acknowledgement
