@@ -5,7 +5,7 @@
 
 ---
 
-Since the start of this repository, many help is, again, [really grateful](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
+Since the start of this repository, help from many people is, again, [really grateful](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
 * If your info in the acknowledgmen is out-dated, pls [create an issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new). It will be updated in 48 hrs unless something really unexpected happened
 * Any third-party advertisement is welcome here with the premise of non-profit purpose. This repository will be always public welfare.
     * If you did do that, welcome to contact me to add your info into acknowledgement
