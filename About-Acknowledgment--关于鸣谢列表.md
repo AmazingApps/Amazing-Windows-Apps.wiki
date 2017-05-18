@@ -2,6 +2,7 @@
 * 如果您在鸣谢列表内的信息有任何变动，请[新建一个issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new)。除非有特殊情况，信息变更将在48小时内更新
 * 本项目欢迎任何形式的第三方宣传，当然前提是不盈利。本项目也将始终贯彻公益的初衷。
     * 如过您是第三方宣传方，欢迎[联系我](mailto:EMLVIRUS@outlook.com)将相关信息加入鸣谢列表
+        * 请注意：只有发布原创文章或进行友链合作才会被列入
 
 ---
 
@@ -9,3 +10,4 @@ Since the start of this repository, help from many people is, again, [really gra
 * If your info in the acknowledgmen is out-dated, pls [create an issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new). It will be updated in 48 hrs unless something really unexpected happened
 * Any third-party advertisement is welcome here with the premise of non-profit purpose. This repository will be always public welfare.
     * If you did do that, welcome to [contact me](mailto:EMLVIRUS@outlook.com) to add your info into acknowledgement
+        * Note that you will be listed only if you post an original essay or add a friendship link
