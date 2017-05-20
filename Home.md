@@ -36,25 +36,17 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
         * 如果您不知道该说什么，您也可以卖个萌
     * 向我[发送pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master)直接修改。
 
-    无论如何，贡献都是受欢迎的。 
+    无论如何，贡献都是受欢迎的。另外，强烈建议您通读[贡献指引](https://github.com/EMLVIRUS/Amazing-Windows-Apps/wiki/Contribution-Guidelines-%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%BC%95)
 
-3. 如何减少进入列表的时间？
-
-    由于任何应用在加入列表之前都必须经过[固定程序](https://github.com/EMLVIRUS/Amazing-Windows-Apps/wiki/Workflow-%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)的测试以及审阅，因此，以下建议可能会一定程度的减少列入列表的时间：
-    
-    * 为每个建议的应用新建一个issue
-    * 提供更多详细信息，如便携化、多语言支持情况、跨平台支持情况、是否开源等
-    * 可信的第三方对该应用的审阅或测试结果
-
-4. 这里面的软件有可疑行为！！！
+3. 这里面的软件有可疑行为！！！
 
     如果你发现有可疑的行为，请参考问题2中方式给出建议并说明具体行为。我将尽快进行调查。
 
-5. 为何未启用GitBook的电子书生成功能？
+4. 为何未启用GitBook的电子书生成功能？
 
     考虑到该项目更新工作量大，频率快，稳定的电子书版本发布并不现实。
 
-6. 本项目会扩展到其它平台吗？比如Linux/Android/Mac？
+5. 本项目会扩展到其它平台吗？比如Linux/Android/Mac？
 
     不会，这已经超出我的维护能力。但是如果有其他人愿意邀请我共同参与，尽管可能贡献有限，我仍旧十分愿意尽绵薄之力。
 
@@ -75,24 +67,16 @@ This repo is edited and pushed to GitBook server with GitBook Editor. Later chan
     * [create a new issue](https://github.com/EMLVIRUS/Amazing-Windows-Apps/issues/new) with app name & official web
     * [send me pull request](https://github.com/EMLVIRUS/Amazing-Windows-Apps/pull/new/master) to fix it directly. 
 
-    Contribution is always welcome anyway.
+    Contribution is always welcome anyway. Plus, pls also go through [contribution guidelines](https://github.com/EMLVIRUS/Amazing-Windows-Apps/wiki/Contribution-Guidelines-%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%BC%95)
 
-3. How can I make my suggestion listed faster?
-
-    Any app must be sent to [manual review](https://github.com/EMLVIRUS/Amazing-Windows-Apps/wiki/Workflow-%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B) before listed. Here are some advice for reducing review time:
-
-    * create a new issue for every app individually
-    * provide as much info as you can: portable, open source, cross-platform plan, etc.
-    * review result from a reliable third party
-
-4. Hey. PUA in your list!!!!
+3. Hey. PUA in your list!!!!
 
     Please refer Q2 to give your suggestion. I will investigate into it asap.
 
-5. Why didn't you enable ebooks generation on GitBook?
+4. Why didn't you enable ebooks generation on GitBook?
 
     Considering that how great update the work amount and how high update frequency can be, a stable ebook release is NOT practical at all.
 
-6. Will you work as similar repository for other platform like Linux, Android, Mac, etc.?
+5. Will you work as similar repository for other platform like Linux, Android, Mac, etc.?
 
     Never. This is out of my reach already. If someone else invites to to collaborate, tough a little to contribute, I'm very glad to.
