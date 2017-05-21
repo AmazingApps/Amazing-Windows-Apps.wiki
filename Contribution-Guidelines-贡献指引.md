@@ -71,3 +71,11 @@ Any contribution to the repository is always welcome and grateful. If you expect
         3. requires other libraries despite C++, .Net framework, such as Java
     5. count up 1 on the badge in [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md) and add your info to [acknowledgement](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
         * **stop by this step if you don't know how detailedly**
+
+* create a pull request to remove an existing app:
+    1. if it is controversial as [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md), reomve official link and stike it through
+    2. if it should be in the [black list](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/blacklist.md), delete it category, add it to black list with the condition number
+    3. count down 1 on badge in [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md) and add your info to [acknowledgement](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
+        * **stop by this step if you don't know how detailedly**
+
+If any other questions, pls [contact owner](https://t.me/EMLVIRUS)
