@@ -18,7 +18,7 @@
     2. 请标注相关信息：
         * 请用第三级标题写应用名并在应用名处附带官网链接，随后请根据具体信息添加标识logo
             * 如果位于官网主页的下载按钮指向一个二级站点，且安装包URL位于该站点，请使用第六级标题在第二行分开标注官网与下载页面（此时请勿在第一行的应用名处附带官网链接）
-            * 标识logo位于assets目录下，使用相对路径表示，并且要求带文件后缀名
+            * 标识logo位于`assets`目录下，使用相对路径表示，并且要求带文件后缀名
                 * 如果因应用特定界面语言而需要新logo的请[联系owner](https://t.me/EMLVIRUS)
                 * 标识logo请按照顺序排列：免费→开源→支持的语种→便携→跨平台
         * 使用概括性语言描述应用功能：对于一个awesome list而言，**完整简洁的概括**至关重要
@@ -55,3 +55,19 @@ Any contribution to the repository is always welcome and grateful. If you expect
 
 >**If you don't know Markdown, pls create an issue instead of a pull request**
 
+* create a pull request for adding new app:
+    1. pls confirm that the app meets requirement from [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md)
+    2. commit relevant info:
+        * pls use h3 to write the app name with link to official site, with marking logos followed
+            * if download button on official home points to a secondary page on which there is installer URL, pls use h6 to write official home & download page individually in another line (in this case, do not attach official link in the first lineon the app name).
+            * marking logos are under `assets` folder, located with relevant path, with filename suffix.
+                * pls [contact owner](https://t.me/EMLVIRUS) if a new logo required for UI language in a specific app
+                * arrange the logos in such order: free→open source→supported languages→portable→multi-platform
+        * descibe the app in conclusive wording: **complete & brief conclusion** is really critical to an awesome list
+    3. if the app creator is chinses nationality (including Hong Kong, Macow & Taiwan), pls copy it to [china's app.md](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/china-apps.md) unless the creator asked you not to
+    4. pls add extra desciption in another line if the app: 
+        1. downloads or bundles orther harmless apps
+        2. does not receive update for long but no bug found
+        3. requires other libraries despite C++, .Net framework, such as Java
+    5. count up 1 on the badge in [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md) and add your info to [acknowledgement](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
+        * **stop by this step if you don't know how detailedly**
