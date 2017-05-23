@@ -1,4 +1,5 @@
 首先，对于任何贡献表示欢迎和感谢。阅读以下内容将进一步帮助本项目变得更好：
+
 （当然，如果您无法理解下列内容，您也不必在贡献时有所顾忌，这毕竟只是建议）
 
 * 当您创建一个关于添加新应用的issue时：
@@ -42,6 +43,8 @@
 ---
 
 Any contribution to the repository is always welcome and grateful. If you expect better experience, pls go through contents below:
+
+(Remember these are always **SUGGESTIONS**)
 
 * create an issue for new app request:
     1. pls confirm that the app meets requirement from [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md)
