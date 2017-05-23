@@ -1,6 +1,6 @@
 本项目从开始至今，受到许多帮助，对此再次[表示感谢](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
 
-当至少满足以下情况之一时，您的会被列入到`其他个人`中：
+当至少满足以下情况之一时，您会被列入到鸣谢列表的`其他个人`中：
 * 提出一个被收录的应用
 * 发送一个被合并的pull request
 * 给出一个被采纳的意见
