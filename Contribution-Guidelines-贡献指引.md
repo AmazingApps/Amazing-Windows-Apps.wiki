@@ -23,6 +23,7 @@
             * 标识logo位于`assets`目录下，使用相对路径表示，并且要求带文件后缀名
                 * 如果因应用特定界面语言而需要新logo的请[联系owner](https://t.me/EMLVIRUS)
                 * 标识logo请按照顺序排列：免费→开源→支持的语种→便携→跨平台
+                * 若该应用开源，请使用图片的titile属性注明开源协议、托管站点与开源地址，title格式为：开源协议@托管站点: 开源地址
         * 使用概括性语言描述应用功能：对于一个awesome list而言，**完整简洁的概括**至关重要
     3. 如果该应用创建人具有中国国籍（包含港澳台地区），除非创建人另有要求，请复制到[国产应用目录](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/china-apps.md)中
     4. 如果该应用存在以下情况，请在应用描述后另转一行添加额外描述：
@@ -67,6 +68,7 @@ Any contribution to the repository is always welcome and grateful. If you expect
             * marking logos are under `assets` folder, located with relevant path, with filename suffix.
                 * pls [contact owner](https://t.me/EMLVIRUS) if a new logo required for UI language in a specific app
                 * arrange the logos in such order: free→open source→supported languages→portable→multi-platform
+                * if this app is open source, use the title property of an image to descibe the info as: lisence@host site: open source address
         * descibe the app in conclusive wording: **complete & brief conclusion** is really critical to an awesome list
     3. if the app creator is chinses nationality (including Hong Kong, Macow & Taiwan), pls copy it to [china's app.md](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/china-apps.md) unless the creator asked you not to
     4. pls add extra desciption in another line if the app: 
