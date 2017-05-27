@@ -28,7 +28,7 @@
     3. 如果该应用创建人具有中国国籍（包含港澳台地区），除非创建人另有要求，请复制到[国产应用目录](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/china-apps.md)中
     4. 如果该应用存在以下情况，请在应用描述后另转一行添加额外描述：
         1. 联网下载或捆绑其它软件安装包，但目标软件具有完善卸载功能且无害、无明显恶意行为的
-        2. 长期未更新但无明显bug的
+        2. （仍在维护但）长期未更新且无明显bug的；若不清楚该应用是否仍被维护，请使用删除线表示。
         3. 除C++、.Net framework等之外需要其它额外运行库的，如Java
     5. 在[README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md)的计数badge处+1，并在[acknowledgement](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)处添加您的信息
         * **如果您不清楚具体实现方式，请到此为止**
@@ -73,7 +73,7 @@ Any contribution to the repository is always welcome and grateful. If you expect
     3. if the app creator is chinses nationality (including Hong Kong, Macow & Taiwan), pls copy it to [china's app.md](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/china-apps.md) unless the creator asked you not to
     4. pls add extra desciption in another line if the app: 
         1. downloads or bundles orther harmless apps
-        2. does not receive update for long but no bug found
+        2. (is still be maintianed but) do not receive update for long and no bug found; stike it through if it is unclear if it is still being maintained.
         3. requires other libraries despite C++, .Net framework, such as Java
     5. count up 1 on the badge in [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md) and add your info to [acknowledgement](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
         * **stop by this step if you don't know how detailedly**
