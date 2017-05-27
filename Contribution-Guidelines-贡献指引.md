@@ -72,14 +72,14 @@ Any contribution to the repository is always welcome and grateful. If you expect
         * descibe the app in conclusive wording: **complete & brief conclusion** is really critical to an awesome list
     3. if the app creator is chinses nationality (including Hong Kong, Macow & Taiwan), pls copy it to [china's app.md](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/china-apps.md) unless the creator asked you not to
     4. pls add extra desciption in another line if the app: 
-        1. downloads or bundles orther harmless apps
-        2. (is still be maintianed but) do not receive update for long and no bug found; stike it through if it is unclear if it is still being maintained.
-        3. requires other libraries despite C++, .Net framework, such as Java
+        1. downloads or bundles other harmless apps
+        2. (is still maintained but) do not receive update for a long time and there are no known bugs; strike it through if it is unclear whether it is still being maintained.
+        3. requires other libraries than C++, .Net framework, such as Java
     5. count up 1 on the badge in [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md) and add your info to [acknowledgement](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
         * **stop by this step if you don't know how detailedly**
 
 * create a pull request to remove an existing app:
-    1. if it is controversial as [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md), reomve official link and stike it through
+    1. if it is controversial as [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md), remove official link and strike it through
     2. if it should be in the [black list](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/blacklist.md), delete it category, add it to black list with the condition number
     3. count down 1 on badge in [README](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/README.md) and add your info to [acknowledgement](https://github.com/EMLVIRUS/Amazing-Windows-Apps/blob/master/acknowledgement.md)
         * **stop by this step if you don't know how detailedly**
